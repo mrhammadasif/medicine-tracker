@@ -1,0 +1,26 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+
+  // i18n-ally configuration
+  "i18n-ally.localesPaths": ["src/i18n/locales"],
+  "i18n-ally.sourceLanguage": "en",
+  "i18n-ally.displayLanguage": "ur",
+  "i18n-ally.keystyle": "nested",
+  "i18n-ally.enabledFrameworks": ["react-i18next"],
+  "i18n-ally.namespace": false,
+  "i18n-ally.pathMatcher": "{locale}.json",
+  "i18n-ally.sortKeys": true,
+  "workbench.colorCustomizations": {
+    "editorInlayHint.background": "#00000000",
+    "editorInlayHint.foreground": "#7e40a5",
+    "editorInlayHint.parameterBackground": "#00000000",
+    "editorInlayHint.parameterForeground": "#4e5980",
+    "tab.activeBackground": "#484367",
+    "statusBar.noFolderBackground": "#551913",
+    "statusBar.noFolderForeground": "#FEFCFC"
+  }
+}

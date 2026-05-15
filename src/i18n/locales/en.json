@@ -1,0 +1,84 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "back": "Back",
+    "done": "Done",
+    "search": "Search",
+    "noData": "No data available"
+  },
+  "auth": {
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "signInSubtitle": "Sign in to your account",
+    "signUpSubtitle": "Sign up to get started",
+    "phoneNumber": "Phone Number",
+    "phonePlaceholder": "+92 300 1234567",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "pleaseWait": "Please wait...",
+    "switchToSignUp": "Don't have an account? ",
+    "switchToSignIn": "Already have an account? "
+  },
+  "home": {
+    "todaysMedicines": "Today's Medicines",
+    "missedDoses": "Missed Doses",
+    "noMedicines": "No medicines scheduled for today.",
+    "noMedicinesSubtitle": "Medicines will appear here once assigned.",
+    "allCaughtUp": "All caught up! No missed doses.",
+    "takeNow": "💊 Take Now",
+    "taken": "✅ Taken",
+    "missed": "❌ Missed",
+    "pending": "⏳ Pending",
+    "missedLabel": "🔴 MISSED"
+  },
+  "history": {
+    "title": "📅 History",
+    "subtitle": "Track your medication history",
+    "calendarPlaceholder": "Calendar view will appear here.",
+    "calendarHint": "Green = taken, Red = missed, Yellow = partial",
+    "dayDetails": "Day Details",
+    "tapToView": "Tap a day on the calendar to view details.",
+    "noRecords": "No dose records for this day.",
+    "takenAt": "Taken at {{time}}"
+  },
+  "calendar": {
+    "mo": "Mo",
+    "tu": "Tu",
+    "we": "We",
+    "th": "Th",
+    "fr": "Fr",
+    "sa": "Sa",
+    "su": "Su"
+  },
+  "camera": {
+    "title": "Take Medicine Photo",
+    "requestingPermission": "Requesting camera permission...",
+    "permissionRequired": "Camera access is required to take medicine photos.",
+    "grantPermission": "Grant Permission",
+    "goBack": "Go Back",
+    "retake": "Retake",
+    "saving": "Saving...",
+    "confirmButton": "Confirm ✓"
+  },
+  "notifications": {
+    "reminderTitle": "💊 Medicine Reminder",
+    "reminderBody": "Time to take {{name}} ({{dosage}}) in 5 minutes!"
+  },
+  "tabs": {
+    "home": "Home",
+    "history": "History"
+  },
+  "greeting": {
+    "morning": "Good Morning",
+    "afternoon": "Good Afternoon",
+    "evening": "Good Evening"
+  }
+}

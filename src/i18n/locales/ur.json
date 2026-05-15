@@ -1,0 +1,84 @@
+{
+  "common": {
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "کچھ غلط ہو گیا",
+    "retry": "دوبارہ کوشش کریں",
+    "cancel": "منسوخ",
+    "confirm": "تصدیق",
+    "save": "محفوظ کریں",
+    "delete": "حذف کریں",
+    "back": "واپس",
+    "done": "مکمل",
+    "search": "تلاش",
+    "noData": "کوئی ڈیٹا دستیاب نہیں"
+  },
+  "auth": {
+    "welcomeBack": "واپسی پر خوش آمدید",
+    "createAccount": "اکاؤنٹ بنائیں",
+    "signInSubtitle": "اپنے اکاؤنٹ میں سائن ان کریں",
+    "signUpSubtitle": "شروع کرنے کے لیے سائن اپ کریں",
+    "phoneNumber": "فون نمبر",
+    "phonePlaceholder": "+92 300 1234567",
+    "password": "پاس ورڈ",
+    "passwordPlaceholder": "••••••••",
+    "signIn": "سائن ان",
+    "signUp": "سائن اپ",
+    "pleaseWait": "براہ کرم انتظار کریں...",
+    "switchToSignUp": "اکاؤنٹ نہیں ہے؟ ",
+    "switchToSignIn": "پہلے سے اکاؤنٹ ہے؟ "
+  },
+  "home": {
+    "todaysMedicines": "آج کی دوائیں",
+    "missedDoses": "چھوٹی ہوئی خوراکیں",
+    "noMedicines": "آج کے لیے کوئی دوائی مقرر نہیں ہے۔",
+    "noMedicinesSubtitle": "دوائیں تفویض ہونے کے بعد یہاں ظاہر ہوں گی۔",
+    "allCaughtUp": "سب مکمل! کوئی خوراک نہیں چھوٹی۔",
+    "takeNow": "💊 ابھی لیں",
+    "taken": "✅ لی گئی",
+    "missed": "❌ چھوٹ گئی",
+    "pending": "⏳ زیر التواء",
+    "missedLabel": "🔴 چھوٹ گئی"
+  },
+  "history": {
+    "title": "📅 تاریخچہ",
+    "subtitle": "اپنی دوائیوں کی تاریخ دیکھیں",
+    "calendarPlaceholder": "کیلنڈر یہاں ظاہر ہوگا۔",
+    "calendarHint": "سبز = لی گئی، سرخ = چھوٹ گئی، پیلا = جزوی",
+    "dayDetails": "دن کی تفصیلات",
+    "tapToView": "تفصیلات دیکھنے کے لیے کیلنڈر پر دن پر ٹیپ کریں۔",
+    "noRecords": "اس دن کا کوئی ریکارڈ نہیں۔",
+    "takenAt": "{{time}} پر لی گئی"
+  },
+  "calendar": {
+    "mo": "پیر",
+    "tu": "منگل",
+    "we": "بدھ",
+    "th": "جمعرات",
+    "fr": "جمعہ",
+    "sa": "ہفتہ",
+    "su": "اتوار"
+  },
+  "camera": {
+    "title": "دوائی کی تصویر لیں",
+    "requestingPermission": "کیمرے کی اجازت مانگی جا رہی ہے...",
+    "permissionRequired": "دوائی کی تصویریں لینے کے لیے کیمرے تک رسائی ضروری ہے۔",
+    "grantPermission": "اجازت دیں",
+    "goBack": "واپس جائیں",
+    "retake": "دوبارہ لیں",
+    "saving": "محفوظ ہو رہا ہے...",
+    "confirmButton": "تصدیق ✓"
+  },
+  "notifications": {
+    "reminderTitle": "💊 دوائی کی یاد دہانی",
+    "reminderBody": "{{name}} ({{dosage}}) لینے کا وقت 5 منٹ میں!"
+  },
+  "tabs": {
+    "home": "ہوم",
+    "history": "تاریخچہ"
+  },
+  "greeting": {
+    "morning": "صبح بخیر",
+    "afternoon": "دوپہر بخیر",
+    "evening": "شام بخیر"
+  }
+}
